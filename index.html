@@ -3,9 +3,66 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Welcome - Becca's Dream Life</title>
+    <link rel="icon" href="tab lemon.png" type="image/png">
+
+        <style>
+            body {
+    margin: 0;
+    background-color: #ff5100;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+    overflow: hidden;
+}
+.slow-zoom {
+    animation: slowZoom 6s ease-in-out infinite;
+}
+
+.fast-wiggle {
+    animation: fastWiggle 0.8s ease-in-out infinite;
+}
+
+@keyframes slowZoom {
+    0%, 100% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.12);
+    }
+}
+
+@keyframes fastWiggle {
+    0%, 100% {
+        transform: rotate(0deg);
+    }
+    25% {
+        transform: rotate(-3deg);
+    }
+    50% {
+        transform: rotate(3deg);
+    }
+    75% {
+        transform: rotate(-2deg);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .slow-zoom,
+    .fast-wiggle {
+        animation: none;
+    }
+}
+    </style>
 </head>
 <body>
-    hello world
+    <div class="slow-zoom"
+    style="
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+">
+    <h1 class="fast-wiggle">something exciting is coming soon!</h1>
+    </div>
 </body>
-</html>
